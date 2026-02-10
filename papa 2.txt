@@ -1,0 +1,23 @@
+# Papa Mere Papa Website
+
+## Description
+Ye website mere papa ke liye ek special love website hai jahan unki photos, personal messages aur pyar bhare notes hain. Is website ko dekh kar papa ko mere emotions aur appreciation ka ehsaas hoga.
+
+## Features
+- Beautiful photos and design
+- Personalized messages for dad
+- Smooth fonts and colors
+- Mobile-friendly and responsive layout
+- Background music for a loving vibe
+
+## How to Use
+1. Download ya clone project files.
+2. Open `index.html` apne browser me.
+3. Website enjoy karein aur apne papa ke saath share karein.
+
+## Author
+Created with ❤️ by Noor
+
+## Credits
+- Fonts by [Google Fonts](https://fonts.google.com/)
+- Music aur images can be personalized
